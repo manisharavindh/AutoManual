@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "manual": "suzuki-jimny-om",
+    "question": "how to check tyre pressure",
+    "expected_pages": [310, 165]
+  },
+  {
+    "id": 2,
+    "manual": "suzuki-jimny-om",
+    "question": "how often should I rotate the tyres",
+    "expected_pages": [311, 312]
+  },
+  {
+    "id": 3,
+    "manual": "suzuki-jimny-om",
+    "question": "how to jump start a dead battery",
+    "expected_pages": [349, 350]
+  },
+  {
+    "id": 4,
+    "manual": "suzuki-jimny-om",
+    "question": "what engine oil grade and viscosity is recommended",
+    "expected_pages": [247, 248, 294, 295, 371]
+  },
+  {
+    "id": 5,
+    "manual": "suzuki-jimny-om",
+    "question": "what fuel octane rating should I use",
+    "expected_pages": [368]
+  },
+  {
+    "id": 6,
+    "manual": "suzuki-jimny-om",
+    "question": "where are the fuses in the engine compartment",
+    "expected_pages": [315, 316, 317]
+  },
+  {
+    "id": 7,
+    "manual": "suzuki-jimny-om",
+    "question": "what headlight bulb wattage does it use",
+    "expected_pages": [319]
+  },
+  {
+    "id": 8,
+    "manual": "suzuki-jimny-om",
+    "question": "how to position the jack when changing a flat tyre",
+    "expected_pages": [343, 345]
+  },
+  {
+    "id": 9,
+    "manual": "re-guerrilla-450-om",
+    "question": "what is the recommended tyre pressure for front and rear",
+    "expected_pages": [18, 100]
+  },
+  {
+    "id": 10,
+    "manual": "re-guerrilla-450-om",
+    "question": "what engine oil grade and capacity should I use",
+    "expected_pages": [21]
+  },
+  {
+    "id": 11,
+    "manual": "re-guerrilla-450-om",
+    "question": "how does ABS work on this motorcycle",
+    "expected_pages": [76]
+  },
+  {
+    "id": 12,
+    "manual": "re-guerrilla-450-om",
+    "question": "how to check drive chain slack or tension",
+    "expected_pages": [110, 112, 113]
+  },
+  {
+    "id": 13,
+    "manual": "re-guerrilla-450-om",
+    "question": "how to switch between performance and ECO ride mode",
+    "expected_pages": [32, 33]
+  },
+  {
+    "id": 14,
+    "manual": "re-guerrilla-450-om",
+    "question": "what is the fuel tank capacity",
+    "expected_pages": [18]
+  },
+  {
+    "id": 15,
+    "manual": "re-guerrilla-450-om",
+    "question": "what is the spark plug gap",
+    "expected_pages": [16]
+  }
+]
