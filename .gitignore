@@ -134,3 +134,27 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+data/*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Vector database & local artifacts
+backend/data/
+chroma_db/
+
+
+data/chroma/*
+data/manuals/*
+
+!data/chroma/.gitkeep
+!data/manuals/.gitkeep
