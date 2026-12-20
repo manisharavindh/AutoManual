@@ -1,8 +1,7 @@
 """Quick retrieval sanity check against the ChromaDB 'manuals' collection.
 
 Usage (from repo root):
-    backend/.venv/bin/python backend/search_test.py "how to check tyre pressure"
-    backend/.venv/bin/python backend/search_test.py "engine oil grade" suzuki-jimny-om
+    backend/.venv/bin/python backend/search_test.py "<question>" [manual_name]
 """
 
 import sys

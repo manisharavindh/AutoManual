@@ -1,8 +1,7 @@
-"""Phase 1 ingestion pipeline: extract -> clean -> chunk -> embed -> store in Chroma.
+"""ingestion pipeline: extract -> clean -> chunk -> embed -> store in Chroma.
 
 Usage (from repo root):
-    backend/.venv/bin/python backend/ingest.py data/re-guerrilla-450-om.pdf
-    backend/.venv/bin/python backend/ingest.py data/suzuki-jimny-om.pdf
+    backend/.venv/bin/python backend/ingest.py data/manuals/<manual>.pdf
 """
 
 import re
